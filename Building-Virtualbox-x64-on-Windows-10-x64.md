@@ -1,6 +1,6 @@
 **Guest Additions will not be built using these instructions!**
 
-Instructions are based on:
+Parts of these instructions are based on:
 * [Official Virtualbox build Instructions](https://www.virtualbox.org/wiki/Windows%20build%20instructions)
 * [User Yurii.Ch, Virtualbox forums](https://forums.virtualbox.org/viewtopic.php?f=10&t=90552#p438925)
 * [User NTI, Virtualbox forums](https://forums.virtualbox.org/viewtopic.php?f=10&t=73799)
